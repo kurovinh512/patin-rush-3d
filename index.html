@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATIN RUSH 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game">
+        <canvas id="gameCanvas"></canvas>
+
+        <header class="hud">
+            <div class="logo">PATIN <span>RUSH</span><small>NEON WORLD</small></div>
+            <div class="stats">
+                <div><small>SCORE</small><b id="score">0</b></div>
+                <div><small>DISTANCE</small><b id="distance">0 m</b></div>
+                <div><small>SPEED</small><b id="speed">0 km/h</b></div>
+            </div>
+            <button id="pauseBtn">Ⅱ</button>
+        </header>
+
+        <div class="skills">
+            <div class="nitro">
+                <div><span>NITRO</span><b id="nitroText">100%</b></div>
+                <div class="bar"><i id="nitroBar"></i></div>
+            </div>
+            <div class="skill"><kbd>SPACE</kbd> JUMP</div>
+            <div class="skill"><kbd>Q</kbd> DRIFT</div>
+            <div class="skill"><kbd>E</kbd> SHIELD</div>
+            <div class="skill"><kbd>R</kbd> ULTIMATE</div>
+        </div>
+
+        <div id="message"></div>
+
+        <section id="startScreen" class="overlay">
+            <div class="panel">
+                <p class="eyebrow">WELCOME TO NEON WORLD</p>
+                <h1>PATIN <span>RUSH</span> 3D</h1>
+                <p>Chinh phục thành phố. Tăng tốc. Drift. Bứt phá.</p>
+                <button id="startBtn">START GAME →</button>
+                <div class="instructions">
+                    <div><kbd>W A S D</kbd><small>Di chuyển</small></div>
+                    <div><kbd>MOUSE</kbd><small>Xoay camera</small></div>
+                    <div><kbd>SHIFT</kbd><small>Nitro</small></div>
+                    <div><kbd>SPACE</kbd><small>Nhảy</small></div>
+                    <div><kbd>Q</kbd><small>Drift</small></div>
+                    <div><kbd>E</kbd><small>Khiên</small></div>
+                    <div><kbd>R</kbd><small>Ultimate</small></div>
+                    <div><kbd>I / O</kbd><small>Zoom</small></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pauseScreen" class="overlay">
+            <div class="panel">
+                <h2>PAUSED</h2>
+                <button id="resumeBtn">TIẾP TỤC</button>
+                <button id="restartBtn" class="secondary">CHƠI LẠI</button>
+            </div>
+        </section>
+
+        <section id="gameOverScreen" class="overlay">
+            <div class="panel">
+                <h2>GAME OVER</h2>
+                <p>Điểm: <b id="finalScore">0</b></p>
+                <p>Quãng đường: <b id="finalDistance">0 m</b></p>
+                <button id="againBtn">CHƠI LẠI</button>
+            </div>
+        </section>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
